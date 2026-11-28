@@ -33,6 +33,6 @@ Support ticket CSV -> human-reviewed mapping -> deterministic CRM-shaped Support
 
 ## Diagram viewing
 
-The AWS draw.io file has separate service-overview, approval/execution, operations and network-boundary pages. The network page distinguishes public entry points, managed services and private worker connectivity; detailed subnet/AZ layout remains open. [View or download the four-page PDF](assets/diagrams/aws-architecture.pdf), or open the editable source in draw.io/diagrams.net.
+The AWS draw.io file has separate service-overview, approval/execution, operations and network-boundary pages. The network page distinguishes public entry points, managed services and private worker connectivity; detailed subnet/AZ layout remains open. [Preview the four-page PDF](assets/diagrams/aws-architecture.pdf) or [download it directly](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-architecture.pdf), or open the editable source in draw.io/diagrams.net.
 
 Architecture documents contain editable Mermaid diagrams and links to full-size SVG copies in [assets/diagrams](assets/diagrams) for zooming. When a diagram changes, regenerate its SVG copy from the Mermaid source using native SVG text labels, then check both views for clipped or overlapping text.
