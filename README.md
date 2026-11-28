@@ -28,20 +28,24 @@ Support ticket CSV -> human-reviewed mapping -> deterministic CRM-shaped Support
 - [AWS service mapping - first draft](docs/aws-service-mapping-draft.md)
 - [Orchestration and communication decisions](docs/architecture-orchestration.md)
 - [Network boundaries and anonymous-access ADR](docs/adr-network-boundaries.md)
-- [AWS architecture diagram (PDF download)](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-architecture.pdf)
-- [Editable AWS architecture diagram](assets/diagrams/aws-architecture.drawio)
 
-## Diagram viewing
+## AWS architecture
 
-The AWS draw.io file has separate service-overview, approval/execution, operations and network-boundary pages. The network page distinguishes public entry points, managed services and private worker connectivity; detailed subnet/AZ layout remains open. [Download the four-page PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-architecture.pdf), or open the editable source in draw.io/diagrams.net.
+[Download the complete four-page PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-architecture.pdf)
 
-View individual pages directly on GitHub:
+View the architecture pages in order:
 
-- [AWS service overview](assets/diagrams/aws-service-overview.png)
-- [Approval and execution](assets/diagrams/approval-and-execution.png)
-- [Operations and open choices](assets/diagrams/operations-and-open-choices.png)
-- [Network boundaries](assets/diagrams/network-boundaries.png)
+1. **AWS service overview** — [View on GitHub](assets/diagrams/aws-service-overview.png) · [Open/download PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-service-overview.pdf)
+2. **Approval and execution** — [View on GitHub](assets/diagrams/approval-and-execution.png) · [Open/download PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/approval-and-execution.pdf)
+3. **Operations and open choices** — [View on GitHub](assets/diagrams/operations-and-open-choices.png) · [Open/download PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/operations-and-open-choices.pdf)
+4. **Network boundaries** — [View on GitHub](assets/diagrams/network-boundaries.png) · [Open/download PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/network-boundaries.pdf)
 
-If GitHub's PDF preview reports an error, use the PDF download above or these page images. The PDF preserves selectable text and vector graphics; the draw.io file remains the editable source. Regenerate the PDF and page images whenever that source changes.
+The network page distinguishes public entry points, managed services and private worker connectivity; detailed subnet/AZ layout remains open. Page images provide a read-only view on GitHub and avoid its PDF-preview errors.
+
+[Download the draw.io source to edit your own copy](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-architecture.drawio). Visitors can download or fork the source; changing a local copy or fork does not change this repository. Only accounts granted write access can update the original.
+
+## Other diagrams
 
 Architecture documents contain editable Mermaid diagrams and links to full-size SVG copies in [assets/diagrams](assets/diagrams) for zooming. When a diagram changes, regenerate its SVG copy from the Mermaid source using native SVG text labels, then check both views for clipped or overlapping text.
+
+When the AWS draw.io source changes, regenerate the complete PDF, individual PDFs and page images together.
