@@ -44,6 +44,16 @@ The network page distinguishes public entry points, managed services and private
 
 [Download the draw.io source to edit your own copy](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/assets/diagrams/aws-architecture.drawio). Visitors can download or fork the source; changing a local copy or fork does not change this repository. Only accounts granted write access can update the original.
 
+## AWS Well-Architected reviews
+
+Milestone-based self-assessments document architectural decisions, implementation gaps, and improvement opportunities across all six pillars of the AWS Well-Architected Framework.
+
+| Milestone | Review date (UTC) | Report |
+| --- | --- | --- |
+| Pre-implementation architecture and design | 2026-11-30 | [Review summary and baseline findings](docs/well-architected-reviews/2026-11-30-pre-implementation.md) |
+
+The pre-implementation review is a design-stage baseline, not an assessment of a deployed workload or an AWS certification. Future post-implementation reviews will be added as separate dated milestones to preserve the baseline and demonstrate progress.
+
 ## Other diagrams
 
 Architecture documents contain editable Mermaid diagrams and links to full-size SVG copies in [assets/diagrams](assets/diagrams) for zooming. When a diagram changes, regenerate its SVG copy from the Mermaid source using native SVG text labels, then check both views for clipped or overlapping text.
