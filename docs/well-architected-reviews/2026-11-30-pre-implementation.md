@@ -41,3 +41,5 @@ These themes summarize the review rather than establish new technical requiremen
 Retain this dated baseline unchanged. Add separate dated post-implementation assessments and compare the results with this baseline using evidence from deployment, testing, and operation.
 
 **Source:** AWS Well-Architected Tool, AI Assisted Onboarding, pre-implementation milestone report, dated November 30, 2026 (UTC). This is a project-authored public summary, not the original AWS report. The original report includes account-specific information and a limited-sharing notice and is retained outside the public repository.
+
+[Open/download the full redacted milestone report (PDF, 131 pages)](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/docs/well-architected-reviews/aws-well-architected-pre-implementation-2026-11-30-redacted.pdf). This direct file link bypasses GitHub's PDF preview.

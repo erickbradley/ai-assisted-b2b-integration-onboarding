@@ -50,7 +50,9 @@ Milestone-based self-assessments document architectural decisions, implementatio
 
 | Milestone | Review date (UTC) | Report |
 | --- | --- | --- |
-| Pre-implementation architecture and design | 2026-11-30 | [View full report (redacted PDF)](docs/well-architected-reviews/aws-well-architected-pre-implementation-2026-11-30-redacted.pdf) · [Download PDF](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/docs/well-architected-reviews/aws-well-architected-pre-implementation-2026-11-30-redacted.pdf) · [Review summary and baseline findings](docs/well-architected-reviews/2026-11-30-pre-implementation.md) |
+| Pre-implementation architecture and design | 2026-11-30 | [Open/download full redacted report (PDF, 131 pages)](https://github.com/erickbradley/ai-assisted-b2b-integration-onboarding/raw/refs/heads/main/docs/well-architected-reviews/aws-well-architected-pre-implementation-2026-11-30-redacted.pdf) · [Review summary and baseline findings](docs/well-architected-reviews/2026-11-30-pre-implementation.md) |
+
+The PDF link opens or downloads the original PDF bytes directly, bypassing GitHub's PDF preview. The review summary is viewable on GitHub.
 
 The pre-implementation review is a design-stage baseline, not an assessment of a deployed workload or an AWS certification. Future post-implementation reviews will be added as separate dated milestones to preserve the baseline and demonstrate progress.
 
